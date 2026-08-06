@@ -1,0 +1,39 @@
+# Packet captures may contain sensitive traffic
+*.pcap
+*.pcapng
+*.cap
+
+# Remote Desktop and keys
+*.rdp
+*.pem
+*.key
+*.ppk
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# Credentials and environment files
+.env
+.env.*
+*.secret
+*.secrets
+credentials.json
+
+# Azure and Terraform local state
+.azure/
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
